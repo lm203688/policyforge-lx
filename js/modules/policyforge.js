@@ -221,6 +221,20 @@ export function makePolicyForge(config, ctx) {
       const cl = (res.checklist || []).map((c) => '<li>' + (c.present ? '✅' : '⚠️') + ' ' + esc(c.item) + '</li>').join('');
       box.innerHTML = note + '<pre class="small">' + esc(res.content || '') + '</pre>' + (cl ? '<p><b>Missing-item checklist:</b></p><ul>' + cl + '</ul>' : '') +
         '<div class="row"><button class="ghost" data-save="1">Save document</button></div>' + '<p class="muted small">' + CAPTION + '</p>';
+      // The save button is injected above, so bind it here: binding during the initial
+      // render would attach to a node that does not exist yet, leaving it a dead button.
+      const saveBtn = box.querySelector('[data-save]');
+      if (saveBtn) {
+        saveBtn.addEventListener('click', async () => {
+          const type = q('type').value, lang = q('lang').value;
+          const pre = box.querySelector('pre');
+          // Persist the site first so the document is always attached to a real site record.
+          const s = await api.saveSite(currentSite());
+          const siteId = (s && s.ok && s.id) ? s.id : (current ? current.id : ('site-' + Date.now()));
+          await api.saveDoc(siteId, type, pre ? pre.textContent : '', lang);
+          await render(el);
+        });
+      }
     }
 
     q('save').addEventListener('click', async () => {
@@ -238,15 +252,6 @@ export function makePolicyForge(config, ctx) {
       if (r.ok) renderGen(r);
       else q('genout').innerHTML = '<p class="muted small">' + esc(r.error || 'Generation failed.') + '</p>';
     });
-    const saveBtn = el.querySelector('[data-save]');
-    if (saveBtn) {
-      saveBtn.addEventListener('click', async () => {
-        const type = q('type').value, lang = q('lang').value;
-        const pre = q('genout').querySelector('pre');
-        const r = await api.saveDoc(current ? current.id : 'site-' + Date.now(), type, pre ? pre.textContent : '', lang);
-        await render(el);
-      });
-    }
     el.querySelectorAll('[data-export]').forEach((b) => {
       b.addEventListener('click', async () => {
         const d = docs.find((x) => String(x.id) === b.dataset.export);
