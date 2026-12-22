@@ -1,0 +1,119 @@
+{
+  "name": "PolicyForge",
+  "shortName": "PolicyForge",
+  "tagline": "AI-generated privacy policy and terms templates, local-first",
+  "description": "Answer a short form about your site and generate a privacy policy, terms of service, or cookie notice template. Templates are informational only and may not fit your jurisdiction. Local-first, bring your own Gemini key. No servers, no accounts, no telemetry.",
+  "theme": "#0e7490",
+  "category": "Productivity",
+  "price": 19.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "doc",
+  "free": {
+    "text": "Unlimited local site information and a basic privacy policy template, plus 1 AI generation",
+    "aiLimit": "1 free AI generation (then Pro)"
+  },
+  "pro": {
+    "text": "Everything in Free, all three document types (privacy, ToS, cookie), multiple sites, any language, and export",
+    "price": "$19.99 once"
+  },
+  "features": [
+    "Site information form: data collected, third-party services, storage location, region",
+    "Local privacy policy template (no AI key needed, works offline)",
+    "AI generation of privacy policy, terms of service, and cookie notice templates (bring your own Gemini key)",
+    "Missing-item checklist on every generated document",
+    "Multiple sites and multiple languages (Pro)",
+    "Export documents as .md or .txt (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Storage",
+      "value": "100% on-device (IndexedDB); nothing is uploaded"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Output",
+      "value": "Templates are informational only; review with a qualified professional"
+    },
+    {
+      "label": "Price",
+      "value": "$19.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "PolicyForge vs subscription tools",
+    "headers": [
+      "PolicyForge",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$19.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do I still need a professional review?",
+      "a": "Yes. PolicyForge is a template generator. Generated documents are templates and may not suit your specific business, jurisdiction, or data practices. PolicyForge does not provide legal advice and does not guarantee compliance with GDPR, CCPA, or any other law. You are responsible for having generated documents reviewed by a qualified legal professional before publishing or relying on them."
+    },
+    {
+      "q": "Does PolicyForge guarantee compliance?",
+      "a": "No. PolicyForge does not guarantee compliance with GDPR, CCPA, or any other law, and does not promise templates will fit every jurisdiction. Review with a qualified professional before publishing."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded to us, and the app works offline."
+    },
+    {
+      "q": "How does the AI generation work?",
+      "a": "It uses a bring-your-own-key model. Your site information is sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - unlimited local site information and a basic privacy policy template are free, plus 1 AI generation. Pro unlocks all three document types, multiple sites, multiple languages, and export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$19.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + AI-generated policy and terms templates.",
+  "keywords": [
+    "privacy policy generator",
+    "terms of service template",
+    "cookie notice",
+    "policy template",
+    "legal template",
+    "local",
+    "offline",
+    "privacy",
+    "ai policy generator",
+    "gdpr template"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "PolicyForge: AI-generated privacy policy and terms templates, local-first, $19.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
