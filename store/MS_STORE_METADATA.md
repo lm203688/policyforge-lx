@@ -42,5 +42,5 @@
 - Refund policy: https://lm203688.github.io/policyforge-lx/pages/refund.html
 - All data stays on your device. No servers, no accounts, no telemetry.
 - PolicyForge drafts privacy policy, terms of service, and cookie notice templates from the info you provide. Templates are informational and may not fit your jurisdiction; review with a qualified professional before publishing.
-- **priceId placeholder:** pri_B19_TBD_POLICYFORGE (wire the real Paddle price after product creation; checkout is disabled until then).
+- **priceId:** pri_01mag3mhcpphka80xwcn8jv2gq (wire the real Paddle price after product creation; checkout is disabled until then).
 - **Trademark:** PolicyForge is an independent template generator and is not affiliated with, endorsed by, or connected to any other company. It does not provide legal advice and does not guarantee compliance with GDPR, CCPA or any other law. It is not a law firm.
